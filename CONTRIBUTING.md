@@ -25,7 +25,7 @@ The same workflow, standards and Definition of Done apply.
 
 ## Maintaining the documentation
 - Framework documents (`AGENTS.md`, `CLAUDE.md`, `docs/WORKFLOW.md`, `docs/TESTING.md`, `docs/CODING_STANDARDS.md`, `SECURITY.md`, `CONTRIBUTING.md`, `SETUP.md`, the pull request template and `docs/templates/`) are reusable across repositories. Do not add repository-specific content to them.
-- Repository-specific files are filled in for each repository: `docs/REPOSITORY_CONFIG.md` (values, policies and conventions), `README.md`, `docs/ARCHITECTURE.md`, `docs/DOMAIN.md`, `docs/OPERATIONS.md`, `CHANGELOG.md` and `.gitignore`. Items still to be provided are marked `TODO(setup)` or `Not configured`.
+- Repository-specific files are filled in for each repository: `docs/REPOSITORY_CONFIG.md` (values, policies and conventions), `README.md`, `docs/ARCHITECTURE.md`, `docs/DOMAIN.md`, `docs/OPERATIONS.md`, `CHANGELOG.md`, `LICENSE` and `.gitignore`. The framework's own licence is kept in `docs/FRAMEWORK_LICENSE` after setup. Items still to be provided are marked `TODO(setup)` or `Not configured`.
 - Review changes to framework documents like code.
 - Repositories created from the template do not receive later framework changes automatically. When adopting a newer framework version, update the framework documents and the framework version in `docs/REPOSITORY_CONFIG.md` together.
 - Keep each concern in one document and refer to it from elsewhere.

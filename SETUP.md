@@ -182,11 +182,14 @@ Target: `docs/REPOSITORY_CONFIG.md`, Security
 48. **Choose:** Are there automatic security checks on pull requests or before a release? *Options: none; on pull requests; before a release; both.* Ask what they are.
 49. **Describe:** Who should be told about a security problem, and how?
 
-### Topic 11 - Files to keep out of Git
-Target: `.gitignore`
+### Topic 11 - Licence and files to keep out of Git
+Targets: `LICENSE` and `.gitignore`
 
 50. **Choose:** Which technology sections of `.gitignore` should be kept? Select all that apply. Suggest the ones that match question 16.
 51. **Describe:** Are there other files that must never be committed? Suggest any from questions 34, 42 and 43.
+52. **Choose:** Which licence should this project have? *Options: keep the project's existing licence, if it has one; no licence for now; MIT; another licence.* Explain that without a licence, other people have no clear permission to reuse the project. Do not give legal advice. If the user is unsure, record no licence.
+
+The framework has its own MIT licence, which must stay with the framework files but does not decide the licence of the project. If `docs/FRAMEWORK_LICENSE` does not exist yet, move the framework's `LICENSE` there without changing its text. Then, if the user chose a new licence, ask for the copyright holder and year and create `LICENSE` from the official licence text. If you cannot obtain the official text, ask the user to add the licence on GitHub. Never change a licence that the project already has.
 
 ## Review and finish
 
@@ -223,6 +226,7 @@ Make any corrections and present them again. When the user explicitly confirms t
 | `.gitignore` exists | Keep the existing file. List the exact lines to add. |
 | `AGENTS.md` or `CLAUDE.md` exists | Replace it with the framework version once its project-specific rules are recorded under Repository conventions. List anything that would be lost. |
 | Any other file exists | Explain the important differences and recommend which version to keep or how to combine them. The user decides. |
+| `LICENSE` exists | Keep the existing file. Copy `docs/FRAMEWORK_LICENSE` as a separate file. |
 | `.gitattributes` | Do not copy it by default. Its line-ending rule can make many unrelated files appear changed. |
 
 3. Remind the user that names starting with a dot, such as `.github`, may be hidden on their computer.
@@ -231,6 +235,8 @@ Make any corrections and present them again. When the user explicitly confirms t
 6. Ask whether the user wants you to commit the result. Commit, push or create a pull request only as explicitly authorised.
 
 Tell the user that the new rules apply to tasks started after the setup is merged. Work already in progress can finish under the previous process.
+
+**Both routes:** remind the user that GitHub branch rules are not part of the framework files and are not copied by a template. Recommend a ruleset for the default branch that blocks deletion and force pushes and requires a pull request. If only one person approves changes, the number of required approvals must be 0, because GitHub does not let people approve their own pull requests. Private repositories may need a paid GitHub plan. Do not change GitHub settings unless the user explicitly authorises it.
 
 ## After setup
 This guide stays in the repository so that you can return to it. To fill in something you skipped or change an answer, say for example: "Ask me setup question 29 again."
