@@ -1,0 +1,59 @@
+# Covers the technology stacks supported by the framework. During setup, remove the sections that do not apply.
+# Folder patterns match at any depth, so check that they do not hide source folders.
+
+# Secrets and local environment files
+# To share a file that contains no secrets, add an exception, for example: !.env.development
+.env
+.env.*
+!.env.example
+
+# Personal local settings for any AI agent, IDE or tool (shared settings stay tracked)
+*.local
+*.local.*
+
+# Generated reports for all technologies, including coverage (see docs/TESTING.md)
+artifacts/
+
+# .NET build results
+[Bb]in/
+[Oo]bj/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+
+# ASP.NET scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet packages and symbol packages
+*.nupkg
+*.snupkg
+
+# MSBuild binary and structured logs
+*.binlog
+[Bb]uild[Ll]og.*
+
+# .NET test results and coverage
+[Tt]est[Rr]esult*/
+CodeCoverage/
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# JavaScript and TypeScript (Node.js, React and Angular)
+node_modules/
+dist/
+.angular/
+*.tsbuildinfo
+
+# JavaScript and TypeScript test results and coverage
+coverage/
+test-results/
+playwright-report/
+
+# Logs, IDE and temporary files
+*.log
+*.log.*
+.vs/
+~$*
+*~
