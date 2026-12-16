@@ -20,6 +20,9 @@ The framework is set up in its own folder, so your existing files are not change
 4. When setup is complete, copy the files into the root of your repository using the checklist the agent gives you. Combine them with any files you already have instead of replacing those files.
 5. Delete the `ai-framework-setup` folder.
 
+### Licence
+The framework is available under the MIT licence in `LICENSE`. Setup keeps that notice with the framework files and lets you choose a separate licence for your own project.
+
 Everything below this introduction is the blank README for your project.
 <!-- FRAMEWORK INTRODUCTION END -->
 
